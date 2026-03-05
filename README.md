@@ -18,6 +18,7 @@ A desktop application built using C# Windows Forms and MySQL.
 - SHA256 Hashing
 
 ## Screenshots!
-[WhatsApp Image 2026-03-05 at 12 56 01 PM (1)](https://github.com/user-attachments/assets/9819fb06-37ae-40a7-a7d4-051a75ee86c0)
-![WhatsApp Image 2026-03-05 at 12 56 01 PM](https://github.com/user-attachments/assets/d8c1b894-03b2-4ac5-8abb-bc9b6e3c6b27)
 
+![project_form](https://github.com/user-attachments/assets/6821d9bd-fc75-40ac-9122-08d05d00ad50)
+
+![login_register_form](https://github.com/user-attachments/assets/94ea75b1-de3e-4922-a592-558ca2c14fc2)
