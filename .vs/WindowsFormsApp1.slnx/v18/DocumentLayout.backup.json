@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|c:\\users\\master\\desktop\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\repositories\\user_repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:repositories\\user_repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\repositories\\login_register_repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:repositories\\login_register_repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\repositories\\hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:repositories\\hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\dbConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Repositories\\dbConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\bookRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Repositories\\bookRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\borrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Models\\borrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Master\\Desktop\\SecurityAuthSystem\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Master\\Desktop\\SecurityAuthSystem\\SecurityHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939A0C2-4219-4340-BB7A-A28B30DA3D5B}|libraryManagementSystem.csproj|solutionrelative:Form2.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "user_repo.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\user_repo.cs",
+              "RelativeDocumentMoniker": "Repositories\\user_repo.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\user_repo.cs",
+              "RelativeToolTip": "Repositories\\user_repo.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:03:16.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:05:09.325Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:12:56.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.cs [Design]*",
+              "RelativeToolTip": "Form2.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:27:40.038Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.cs*",
+              "RelativeToolTip": "Form2.cs*",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T20:50:46.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:28:09.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login_register_repo.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\login_register_repo.cs",
+              "RelativeDocumentMoniker": "Repositories\\login_register_repo.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\login_register_repo.cs",
+              "RelativeToolTip": "Repositories\\login_register_repo.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:58:06.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "hash.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\hash.cs",
+              "RelativeDocumentMoniker": "Repositories\\hash.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\hash.cs",
+              "RelativeToolTip": "Repositories\\hash.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T20:33:22.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "dbConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\dbConnection.cs",
+              "RelativeDocumentMoniker": "Repositories\\dbConnection.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\dbConnection.cs",
+              "RelativeToolTip": "Repositories\\dbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:34:01.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "bookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\bookRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\bookRepository.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Repositories\\bookRepository.cs",
+              "RelativeToolTip": "Repositories\\bookRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:39:55.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "users.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\users.cs",
+              "RelativeDocumentMoniker": "Models\\users.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\users.cs",
+              "RelativeToolTip": "Models\\users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:19:46.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "category.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\category.cs",
+              "RelativeDocumentMoniker": "Models\\category.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\category.cs",
+              "RelativeToolTip": "Models\\category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:10:46.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "borrowing.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\borrowing.cs",
+              "RelativeDocumentMoniker": "Models\\borrowing.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\borrowing.cs",
+              "RelativeToolTip": "Models\\borrowing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:15:40.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "books.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\books.cs",
+              "RelativeDocumentMoniker": "Models\\books.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Models\\books.cs",
+              "RelativeToolTip": "Models\\books.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:06:45.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T11:14:15.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-21T20:31:46.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\SecurityAuthSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\SecurityAuthSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\SecurityAuthSystem\\Form1.cs",
+              "RelativeToolTip": "..\\SecurityAuthSystem\\Form1.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T20:38:13.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SecurityHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\SecurityAuthSystem\\SecurityHelper.cs",
+              "RelativeDocumentMoniker": "..\\SecurityAuthSystem\\SecurityHelper.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\SecurityAuthSystem\\SecurityHelper.cs",
+              "RelativeToolTip": "..\\SecurityAuthSystem\\SecurityHelper.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T20:39:35.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\Master\\Desktop\\WindowsFormsApp1\\Form2.Designer.cs*",
+              "RelativeToolTip": "Form2.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:31:56.166Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
